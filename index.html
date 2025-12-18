@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Konsep Dasar Gerak | Fisika</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      background: #f4f7fb;
+      line-height: 1.6;
+    }
+    header {
+      background: #1e3a8a;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    section {
+      padding: 20px;
+      margin: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #1e3a8a;
+    }
+    .rumus {
+      background: #e0e7ff;
+      padding: 15px;
+      border-left: 5px solid #1e3a8a;
+      margin: 10px 0;
+      font-size: 1.1em;
+    }
+    .contoh {
+      background: #ecfeff;
+      padding: 15px;
+      border-left: 5px solid #0f766e;
+    }
+    /* Animasi */
+    .lintasan {
+      position: relative;
+      height: 120px;
+      background: #e5e7eb;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-top: 15px;
+    }
+    .bola {
+      width: 40px;
+      height: 40px;
+      background: red;
+      border-radius: 50%;
+      position: absolute;
+      top: 40px;
+      left: 0;
+      animation: gerakLurus 5s linear infinite;
+    }
+    @keyframes gerakLurus {
+      0% { left: 0; }
+      100% { left: calc(100% - 40px); }
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #1e3a8a;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Fisika SMA</h1>
+  <p>Materi: Konsep Dasar Gerak</p>
+</header>
+
+<section>
+  <h2>Pengantar / Apersepsi</h2>
+  <p>
+    Pernahkah kamu memperhatikan kendaraan yang melaju di jalan, atau bola yang menggelinding di lantai?
+    Semua peristiwa tersebut berkaitan dengan <b>gerak</b>. Dalam fisika, gerak dipelajari untuk memahami
+    bagaimana suatu benda berpindah posisi terhadap waktu dan titik acuan tertentu.
+  </p>
+</section>
+
+<section>
+  <h2>Konsep dan Rumus Dasar Gerak</h2>
+  <p><b>1. Jarak (s)</b> adalah panjang lintasan yang ditempuh benda.</p>
+  <p><b>2. Perpindahan (Δx)</b> adalah perubahan posisi benda dari titik awal ke titik akhir.</p>
+  <p><b>3. Kelajuan (v)</b> adalah jarak yang ditempuh tiap satuan waktu.</p>
+
+  <div class="rumus">
+    v = s / t
+  </div>
+
+  <p><b>4. Kecepatan</b> adalah perpindahan tiap satuan waktu.</p>
+
+  <div class="rumus">
+    v = Δx / t
+  </div>
+</section>
+
+<section>
+  <h2>Contoh Soal</h2>
+  <div class="contoh">
+    <p><b>Soal:</b> Sebuah sepeda menempuh jarak 100 meter dalam waktu 20 detik. Tentukan kelajuannya!</p>
+    <p><b>Diketahui:</b><br>
+      s = 100 m<br>
+      t = 20 s
+    </p>
+    <p><b>Jawab:</b><br>
+      v = s / t<br>
+      v = 100 / 20 = 5 m/s
+    </p>
+    <p><b>Jadi, kelajuan sepeda adalah 5 m/s.</b></p>
+  </div>
+</section>
+
+<section>
+  <h2>Animasi Gerak Lurus</h2>
+  <p>
+    Animasi berikut menunjukkan contoh <b>gerak lurus beraturan</b>, di mana bola bergerak lurus dengan
+    kelajuan tetap.
+  </p>
+  <div class="lintasan">
+    <div class="bola"></div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 | Media Pembelajaran Fisika - Konsep Dasar Gerak</p>
+</footer>
+
+</body>
+</html>
